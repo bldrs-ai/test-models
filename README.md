@@ -32,6 +32,13 @@ carry on regardless, call it as
 ```
 
 
+## City models
+
+`citygml/`, `cityjson/` and `voxcity/` hold city models for Share's city
+formats. Each directory's README lists every file's source and licence;
+those files keep their upstream licences.
+
+
 ## IFC
 The ifc/sp/sp-* models are concatenations of other existing IFCs at https://github.com/Swiss-Property-AG/Portfolio.
 
