@@ -1,4 +1,9 @@
 message,count,expressids,file
+"Invalid STEP detected in parse, but no syntax error detected",1,,unterminated-comment.ifc
+No IfcProjects found?,1,,unterminated-comment.ifc
+"Invalid STEP detected in parse, but no syntax error detected",1,,unterminated-string.ifc
+Syntax error detected on line 0,1,,unterminated-string.ifc
+No IfcProjects found?,1,,unterminated-string.ifc
 "CDT Exception (revolution unwrap): Intersecting constraint edges detected: (16, 17) intersects (0, 1)
 in 'insertEdgeIteration' at ../external/CDT/CDT/include/Triangulation.hpp:554",2,,FM_ARC_DigitalHub.ifc
 "CDT Exception (revolution unwrap): Intersecting constraint edges detected: (0, 47) intersects (23, 24)
